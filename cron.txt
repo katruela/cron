@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ESPNPremium.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Deportes",ESPN Premium
+http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="FOXCentral.mx" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Deportes",FOX Central (1080p)
+http://181.78.106.127:5000/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes",Fox Sports HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+#EXTINF:-1 tvg-id="TNTSports.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Deportes",TNT Sports (Chile) (480p)
+http://205.235.6.29:8000/play/a0xa/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Deportes",TNT Sports (Argentina)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
+#EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Deportes",TNT Sports Premium ArgentinaHD (1080p)
+http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 tvg-id="TyCSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports (1080p)
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+#EXTINF:-1 tvg-id="TyCSportsUSA.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports USA
+http://45.170.130.224:8000/play/a020/index.m3u8
+#EXTINF:-1 tvg-id="fox-sports" tvg-logo="https://nextcloud.media-cloud.cc/apps/files_sharing/publicpreview/NwoFgsGDEwHsm4T?file=/&fileId=1134&x=3840&y=2160&a=true&etag=eb794500cfe52d076ca4ab2acc5b3c35" group-title="Deportes",FOX SPORTS
+https://rhub.4rever.cc/hls/46/index.m3u8
+#EXTINF:-1 tvg-id="espn-2" tvg-logo="https://nextcloud.media-cloud.cc/apps/files_sharing/publicpreview/7mqf2RGpNx25DMn?file=/&fileId=1093&x=3840&y=2160&a=true&etag=14aa21b44064ac8556eb2ddb7e3790b7" group-title="Deportes",ESPN 2
+https://rhub.4rever.cc/hls/44/index.m3u8
+#EXTINF:-1 tvg-id="dsports" tvg-logo="https://nextcloud.media-cloud.cc/apps/files_sharing/publicpreview/bqoA83MPELMNDXr?file=/&fileId=1154&x=3840&y=2160&a=true&etag=bd637b830a609ad1b2e828b4d42fd05e" group-title="Deportes",DSports+
+https://rhub.4rever.cc/hls/48/index.m3u8
+#EXTINF:-1 tvg-id="tyc-sports-arg" tvg-logo="https://nextcloud.media-cloud.cc/apps/files_sharing/publicpreview/STxnQQmyFxi3PaF?file=/&fileId=1175&x=3840&y=2160&a=true&etag=c5bff743f82d546d05dcedb469082b99" group-title="Deportes",TyC Sports ARG
+https://rhub.4rever.cc/hls/50/index.m3u8
+#EXTINF:-1 tvg-id="dsports-2" tvg-logo="https://nextcloud.media-cloud.cc/apps/files_sharing/publicpreview/j6SbKyrMc8xEiFC?file=/&fileId=1184&x=3840&y=2160&a=true&etag=112bdfe5d8a28912f247242ac823bf38" group-title="Deportes",DSports 2
+https://rhub.4rever.cc/hls/51/index.m3u8
+#EXTINF:-1 tvg-id="espn-alternativa" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN (Alternativa)
+https://rhub.4rever.cc/hls/282/index.m3u8
+#EXTINF:-1 tvg-id="espn-3" tvg-logo="https://televvd.com/wp-content/uploads/2024/03/TODOS_2024_ESPN-3-1024x357.png" group-title="Deportes",ESPN 3
+https://rhub.4rever.cc/hls/297/index.m3u8
+#EXTINF:-1 tvg-id="espn-4" tvg-logo="https://deporflix.pe/favicon.ico" group-title="Deportes",ESPN 4
+https://rhub.4rever.cc/hls/298/index.m3u8
+#EXTINF:-1 tvg-id="dsports-alternativa" tvg-logo="https://nextcloud.media-cloud.cc/apps/files_sharing/publicpreview/WeWfJPjX4YoeEsN?file=/&fileId=1164&x=3840&y=2160&a=true&etag=4f2b41ae5656a605deccc5b8a88242e3" group-title="Deportes",DSports (Alternativa)
+https://rhub.4rever.cc/hls/286/index.m3u8
+#EXTINF:-1 tvg-id="espn-5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN 5
+https://rhub.4rever.cc/hls/300/index.m3u8
+#EXTINF:-1 tvg-id="disney-eventos-espn" tvg-logo="https://deporflix.pe/wp-content/uploads/2024/04/DISNEY-EVENTOS-200x300.jpg" group-title="Deportes",DISNEY+ EVENTOS ESPN
+https://rhub.4rever.cc/hls/301/index.m3u8
+#EXTINF:-1 tvg-id="movistar-deportes" tvg-logo="https://i.ibb.co/g7F3Fmx/Movistar-Deportes.jpg" group-title="Deportes",Movistar Deportes
+https://rhub.4rever.cc/hls/309/index.m3u8
